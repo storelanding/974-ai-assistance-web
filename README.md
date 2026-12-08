@@ -29,3 +29,4 @@ output directory `.`. Add your domain under Settings → Domains.
 - `app-ads.txt` must be reachable at `https://future-assistance.vercel.app/app-ads.txt`, and that domain must
   match the developer website declared on Google Play.
 - Privacy Policy URL for the store listing: `https://future-assistance.vercel.app/policies.html`.
+- Data deletion URL (Google Play › Data safety): `https://future-assistance.vercel.app/policies.html#delete-data`.

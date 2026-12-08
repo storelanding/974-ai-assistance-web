@@ -288,6 +288,32 @@ section { scroll-margin-top: 80px; }
 .legal .box { padding: 20px 22px; border-radius: 18px; background: var(--surface); border: 1px solid var(--border); }
 @media (min-width: 900px) { .legal h1 { font-size: 46px; } .legal { padding: 80px 0 56px; } }
 
+/* Privacy Policy layout */
+.policy .container { max-width: 780px; }
+.policy p, .policy li, .policy td { font-size: 17px; line-height: 1.65; }
+.policy section { scroll-margin-top: 90px; }
+.policy section + section { margin-top: 44px; }
+.policy h2 { margin-top: 0; }
+.policy h3 { font-size: 19px; margin: 24px 0 8px; }
+.policy .summary { margin: 0 0 32px; padding: 20px 24px; border-radius: 14px; background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--brand); }
+.policy .summary h2 { font-size: 20px; margin: 0 0 10px; }
+.policy .summary ul { margin: 0; }
+.policy .toc { margin: 0 0 48px; padding: 20px 24px; border-radius: 14px; background: var(--surface); border: 1px solid var(--border); }
+.policy .toc h2 { font-size: 20px; margin: 0 0 10px; }
+.policy .toc ol { margin: 0; padding-left: 24px; }
+.policy .toc li { margin-bottom: 6px; font-size: 16px; }
+.policy .toc a { color: var(--text); }
+.policy .toc a:hover { color: var(--brand-2); }
+@media (min-width: 760px) { .policy .toc ol { columns: 2; column-gap: 40px; } .policy .toc li { break-inside: avoid; } }
+.policy .table-wrap { overflow-x: auto; margin: 16px 0; border: 1px solid var(--border); border-radius: 12px; }
+.policy table { width: 100%; min-width: 560px; border-collapse: collapse; }
+.policy th, .policy td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--border); color: #d8dbf5; }
+.policy th { font-weight: 700; color: var(--text); background: var(--surface-2); font-size: 15px; }
+.policy td { font-size: 16px; }
+.policy tr:last-child td { border-bottom: 0; }
+.policy .to-top { display: inline-block; margin-top: 8px; font-size: 14px; color: var(--muted); }
+.policy .to-top:hover { color: var(--brand-2); }
+
 /* 404 */
 .notfound { min-height: 70vh; display: grid; place-items: center; text-align: center; padding: 60px 20px; }
 .notfound .code { font-size: 110px; font-weight: 800; line-height: 1; margin: 0; }
